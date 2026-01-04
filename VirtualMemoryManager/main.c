@@ -40,8 +40,6 @@ int main(int argc, char *argv[])
             k_ws = atoi(argv[2]);
         }
     }
-    
-    criacao_arquivos();
 
     srand(time(NULL));
 

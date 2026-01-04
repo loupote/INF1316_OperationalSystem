@@ -22,10 +22,10 @@ gcc -Wall -o executavel main.c func.c
 
 ## Execution
 
-Run the program using the following command:
+Run the program using the following command to generate 4 aircrafts:
 
 ```bash
-./executavel
+./executavel 4
 ```
 
 ## Signal Handling

@@ -22,16 +22,19 @@ typedef struct
 
 typedef struct
 {
-    Page mapping[SIZE_PROCESS]; // Contém numeros entre 0 et 31 que representam o endereço da RAM
+    Page mapping[SIZE_PROCESS]; // Contém numeros entre 0 et 31 que mapeiam com o endereço da RAM (pfnumber entre 0 e 15)
 } PageTable;
 
-// Each memory page frame is made of a virtual address and the process it comes from
+
+// Each page frame in the memory (RAM) is able to know what page it stores. Each page frame contains therefore the process number and the virtual address of the page from this process.
 typedef struct{
     int processnum;
     int virtualaddress;
 } PageFrame;
 
+
 int criacao_arquivos();
+
 
 // Funções dos algoritmos de substituição
 int select_NRU(PageTable *pagetables, PageFrame *memoria);
